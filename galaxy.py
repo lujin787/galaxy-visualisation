@@ -2,7 +2,7 @@ import turtle
 import math
 import random
 screen = turtle.Screen()
-screen.setup(600,600)
+screen.setup(900,700)
 screen.tracer(0)
 screen.bgcolor("#000435")
 t=turtle.Turtle()
@@ -57,10 +57,12 @@ def sparkles():
         dist = random.uniform(10,120)
         x = dist*math.cos(angle)*1.35
         y = dist*math.sin(angle)*0.65
-        t.dot(random.uniform(5,10),"#ffffff")
+        t.goto(x,y)
+        t.dot(random.uniform(1,2),"#ffffff")
 sparkles()
 core()
 arms(2000)        
 dust()
 stars()
+screen.update()
 turtle.done()
